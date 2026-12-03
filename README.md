@@ -1,7 +1,7 @@
 <h1 align="center">Hello, I'm Rima Mahmoudi</h1>
 <!-- <h3 align="center">Computer Vision Enthusiast </h3>  -->
 
-- Currently a PhD Student in AI & Computer Vision @INSA CVL in Bourges, France.
+- Currently a PhD Student in AI & Computer Vision @INSA CVL in Bourges, France. (2024 - expected 2028)
 - 🎓 Master's in Computer Vision & Artificial Intelligence @University of Paris Cité. (2024)
 - 🎓 Master's in Image Processing, Visual Computing & Computer Vision @USTHB. (2021)
 - 🎓 Bachelor's in Information Systems & Software Engineering @USTHB. (2019)
